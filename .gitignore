@@ -1,0 +1,10 @@
+# PyInstaller
+*.exe
+*.spec
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
